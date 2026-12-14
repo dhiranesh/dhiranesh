@@ -22,7 +22,7 @@
 
 ## About
 
-I'm a final-year B.Tech student in Artificial Intelligence and Data Science at **K. S. Rangasamy College of Technology**, and an **AI Research Intern at IITM Pravartak Technologies Foundation**.
+I'm a final-year B.Tech student in Artificial Intelligence and Data Science at **K. S. Rangasamy College of Technology**, and an **Research Intern at IITM Pravartak Technologies Foundation**.
 
 I work on the part of ML that starts after training: serving models fast, keeping them observable, and getting more out of the GPUs. Day to day that means running **vLLM** and **SGLang** on **Kubernetes**, tuning batching, KV-cache use and scheduling, and building the tooling to measure what actually changed.
 
